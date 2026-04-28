@@ -20,27 +20,43 @@ function Form() {
     };
 
     return (
-        <form onSubmit={handleSubmit}>
-            <input
-                type="text"
-                name="name"
-                placeholder="Enter your Names"
-                value={form.name}
-                onChange={handleChange}
-            />
-            <br /><br />
+        <div className="flex justify-center items-center min-h-screen bg-gray-100">
+            
+            <form 
+                onSubmit={handleSubmit} 
+                className="bg-white p-8 rounded-xl shadow-md w-80"
+            >
+                <h1 className="text-2xl font-bold mb-6 text-center text-blue-600">
+                    React Form
+                </h1>
 
-            <input
-                type="password"
-                name="password"
-                placeholder="Enter your password"
-                value={form.password}
-                onChange={handleChange}
-            />
-            <br /><br />
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your Names"
+                    value={form.name}
+                    onChange={handleChange}
+                    className="w-full p-2 border border-gray-300 rounded-md mb-4 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                />
 
-            <button type="submit">Submit</button>
-        </form>
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    value={form.password}
+                    onChange={handleChange}
+                    className="w-full p-2 border border-gray-300 rounded-md mb-4 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                />
+
+                <button 
+                    type="submit"
+                    className="w-full bg-blue-600 text-white p-2 rounded-md hover:bg-blue-700 transition"
+                >
+                    Submit
+                </button>
+            </form>
+
+        </div>
     );
 }
 
